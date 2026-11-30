@@ -1,0 +1,21 @@
+# Footage, frames and model weights never go into git (internal testing only).
+# footage/ is ignored except for the source list, which the scripts read.
+footage/*
+!footage/sources.csv
+frames/
+models/
+*.mp4
+*.mkv
+*.webm
+*.part
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+
+# Claude Code local state
+.claude/worktrees/
+.claude/settings.local.json
