@@ -6,7 +6,9 @@ goals against, rebound outcomes, goalie changes and positioning, per goalie and 
 Work so far covers the first building block, finding and following the puck: detection,
 self-training, a tracker and a held-out evaluation. Goalie events will build on it.
 
-<!-- Demo video: non-youth footage only (see Data policy). Drag the mp4 into this README in the GitHub editor to upload it. -->
+**Demo video:** [75 s overlay on a pro game](https://github.com/egor5ka/goalie-analytics/releases/download/demo/demo_pro_75s.mp4)
+(USA vs Latvia, 2023 IIHF Worlds). Yellow ring = tracked puck, orange dashed ring = interpolated
+gap, red dot = raw detection, green box = goalie. Demos use non-youth footage only (see Data policy).
 
 ## What it does today
 
