@@ -10,6 +10,7 @@ SOURCES_CSV = ROOT / "footage" / "sources.csv"
 RAW_DIR = ROOT / "footage" / "raw"
 CLIPS_DIR = ROOT / "footage" / "clips"
 FRAMES_DIR = ROOT / "frames"
+TAGS_DIR = ROOT / "tags"
 
 
 def load_sources(ids: list[str] | None = None) -> list[dict[str, str]]:

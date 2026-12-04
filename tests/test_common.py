@@ -8,7 +8,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
 
 import common  # noqa: E402
 
-FORMATS = {"broadcast", "fixed", "behind_net"}
+FORMATS = {"broadcast", "fixed", "tracking", "behind_net"}
 COLUMNS = ["id", "format", "title", "url", "sample_start", "sample_end", "notes"]
 
 

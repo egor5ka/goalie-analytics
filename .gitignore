@@ -19,3 +19,21 @@ __pycache__/
 # Claude Code local state
 .claude/worktrees/
 .claude/settings.local.json
+
+# Feasibility outputs derived from footage (OCR text, crop images)
+reports/feasibility/
+
+# training datasets (downloaded or built from footage)
+data/
+runs/
+
+# training logs and per-epoch results fetched from the GPU PC
+reports/*_train/
+
+# never commit weights, images, archives or secrets
+*.pt
+*.jpg
+*.jpeg
+*.png
+*.zip
+.env

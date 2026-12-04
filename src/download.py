@@ -1,15 +1,12 @@
 """Download every video in footage/sources.csv to footage/raw/<id>.mp4 with yt-dlp.
 
-Usage: python3 src/download.py [id ...]
+Skips files that already exist and remuxes the output to mp4. Before each download it asks yt-dlp for the
+approximate file size and stops the run unless free space is >= MIN_FREE_GB + that size (FALLBACK_SIZE_GB
+if the estimate is missing). A failed download is retried once after `brew upgrade yt-dlp` (done once per
+run); if it still fails the error is logged and the next row is tried. A missing yt-dlp or brew (OSError)
+counts as a failed attempt.
 
-- Skips files that already exist.
-- On failure, runs `brew upgrade yt-dlp` once per run and retries; if it still
-  fails, logs the error and moves on to the next row.
-- Before each download (unless the file exists) asks `yt-dlp --print filesize_approx`
-  for the size and requires free space >= MIN_FREE_GB + that size (FALLBACK_SIZE_GB
-  if the estimate is missing or the call fails). If not, it stops the run.
-- If yt-dlp or brew is not installed (OSError), the attempt counts as failed for that row.
-- Output is remuxed to mp4.
+Usage: python3 src/download.py [id ...]
 """
 
 from __future__ import annotations
