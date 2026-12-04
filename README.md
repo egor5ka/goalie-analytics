@@ -102,7 +102,6 @@ src/        pipeline scripts (download, sampling, labeling GUIs, detection, trac
 tests/      unit tests (stdlib unittest, tiny synthetic inputs)
 tags/       hand labels per test video (kept local, not in the repo)
 footage/    sources.example.csv; the real sources.csv and all videos stay local
-.claude/    agent and skill definitions used to build this project with Claude Code
 ```
 
 Model weights, datasets, video and frames are git-ignored.
