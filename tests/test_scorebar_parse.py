@@ -78,7 +78,7 @@ class ScoreTest(unittest.TestCase):
         self.assertEqual((r.home, r.away), (4, 1))
 
     def test_team_names_ignored_and_range(self):
-        r = sp.parse_scorebar(toks("CSKA", "2", "1st", "10:00", "0", "DYN"))
+        r = sp.parse_scorebar(toks("HOM", "2", "1st", "10:00", "0", "AWY"))
         self.assertEqual((r.home, r.away, r.period), (2, 0, 1))
         r = sp.parse_scorebar(toks("99", "5"))
         self.assertEqual((r.home, r.away), (5, None))

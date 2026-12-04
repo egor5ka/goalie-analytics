@@ -1,7 +1,11 @@
 # Footage, frames and model weights never go into git (internal testing only).
-# footage/ is ignored except for the source list, which the scripts read.
+# footage/ is ignored except for the example source list; the real sources.csv (youth game links) stays local.
 footage/*
-!footage/sources.csv
+!footage/sources.example.csv
+
+# hand labels of the youth test games stay local
+tags/*
+!tags/.gitkeep
 frames/
 models/
 *.mp4

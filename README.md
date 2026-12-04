@@ -67,6 +67,7 @@ false-puck rate counts images without a puck that get a detection at conf ≥ 0.
 
 ```bash
 python3.12 -m venv .venv && .venv/bin/pip install -r requirements.txt
+cp footage/sources.example.csv footage/sources.csv   # then add your own games
 .venv/bin/python -m unittest discover -s tests          # 242 unit tests, synthetic inputs only
 ```
 
@@ -99,8 +100,8 @@ Training runs on a GPU machine over ssh (`src/remote_train.sh push|start|status|
 ```
 src/        pipeline scripts (download, sampling, labeling GUIs, detection, tracking, training, eval)
 tests/      unit tests (stdlib unittest, tiny synthetic inputs)
-tags/       hand labels (goalie box, puck position, visibility) per test video
-footage/    sources.csv only; videos are never committed
+tags/       hand labels per test video (kept local, not in the repo)
+footage/    sources.example.csv; the real sources.csv and all videos stay local
 .claude/    agent and skill definitions used to build this project with Claude Code
 ```
 
@@ -108,9 +109,10 @@ Model weights, datasets, video and frames are git-ignored.
 
 ## Data policy
 
-The test footage is youth hockey and is used for **internal testing only**. No video, frames or
-crops from it are in this repository or in any demo. Player and goalie identification is
-**vision-only** (jersey number, appearance, tracking), never from audio or commentary.
+The test footage is youth hockey and is used for **internal testing only**. The game list, the
+hand labels, and all video, frames and crops from it stay off this repository; the numbers above
+were measured on them locally. Player and goalie identification is **vision-only** (jersey number,
+appearance, tracking), never from audio or commentary.
 
 ## Roadmap
 

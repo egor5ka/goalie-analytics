@@ -1,0 +1,2 @@
+id,format,title,url,sample_start,sample_end,notes
+demo,broadcast,USA vs Latvia 2023 IIHF Worlds,https://www.youtube.com/watch?v=MBwIxXX8FE4,00:30:00,00:34:00,example row; copy this file to footage/sources.csv and add your games
